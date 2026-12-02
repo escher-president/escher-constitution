@@ -479,7 +479,7 @@ Any member who works for an unexcused absent member shall  receive \$X dollars p
 == Policy on Disability and Accommodation
 Members have a right to reasonable accommodation in the house and  in their labor. To this end, good faith requests for accommodation for  disability (temporary or permanent) to the work manager or suite  managers regarding house or suite chores shall be honored. Should  there be a dispute with regards to this rule, the president shall call the  Judiciary Committee to make a decision.
 = House Officers
-== Officer and Co-Officer Limits
+== Officer and Co-Officer Limits <5.1>
 // Remove empty section
 All officers shall begin their terms on the first day of the contract period  for which they were elected. Co-officerships shall be limited according to the following table:
 #del[
@@ -502,7 +502,7 @@ All officers shall begin their terms on the first day of the contract period  fo
 ]
 #add[
 #table(columns: 4, 
-  table.header([*Position*], [*Fall/Winter*], [*Winter/Fall*], [*Low Occupancy*]),
+  table.header([*Position*], [*Fall/Winter*], [*Winter/Fall*], [*Summer/Low Occupancy*]),
   [House President], [1], [1], [1],
   [Vice Presidents], [2], [0], [1],
   [Treasurer], [1], [1], [1],
@@ -547,6 +547,11 @@ Represents the House in relations with other co-op houses, all ICC  staff, Esche
 Has overall responsibility for House operations. Sees that officers  and committees perform their functions. 
 ====
 Provides #del[Vice Presidents with] agenda for House forums #add[and may preside over House forums].
+#add[
+====
+Publishes the house meeting ballot within 24 hours of the last meeting forum concluding. Publishes voting results
+within 24 hours of the ballot closing.
+]
 ====
 Presides at Officer Meetings and ensures that tasks are properly  delegated and executed. Presides over all joint House Council Officer Meetings. 
 ====
@@ -611,7 +616,7 @@ Informs the Board of any member concerns.
 ====
 Responsible to President and House. 
 ====
-Takes minutes at each House meeting and publicizes them to the  House within 48 hours. 
+Takes minutes at each House meeting #del[and publicizes them to the  House within 48 hours]. 
 ====
 Responsible for the office labor House chore. 
 ====
@@ -744,13 +749,13 @@ Keep a confidential list of positive members.
 Assign an isolation bathroom that suite and provide  signage on the bathroom. 
 =====
 Ensure that quarantining people have access to food, supplies, and other help.
-== Elections <5.5>
+== Elections <5.4>
 ===
 Essential House Officers for the Fall/Winter and Spring/Summer contract periods shall be elected no later than two weeks before the end of the preceding Winter semester. #add[Essential House Officers for the Winter/Fall contract period shall be elected no later than two weeks before the end of the preceding Fall semester.]
 ====
 This meeting shall be open to all members contracted for the applicable term, and members not contracted for the applicable term will not be able to vote on the elected positions for that term.
-====
-Essential House Officers are here defined as positions which require at least 1 member to serve as them during the applicable contract period according to section 5.1.
+==== <5.4.1.2>
+Essential House Officers are here defined as positions which require at least 1 member to serve as them during the applicable contract period according to @5.1.
 ====
 If any essential positions are not filled by this deadline, another  election will be held no later than 3 weeks before the beginning of the Fall/Winter contract period. This meeting will be held virtually, with incoming Fall/Winter members notified at least 2 weeks in  advance and able to vote in the resulting ballot. 
 ===
@@ -815,7 +820,18 @@ Recognizing the potential for nepotism and favoritism, the Work Manager is requi
 == Interim Managers and Turnover Officers
 ===
 The Interim Manager is an elected position which serves as all officers during the interim period between contract periods.
+#add[
 ===
+The house will instate a number of interim managers equal to the number of essential officers (detailed in @5.4.1.2) to ensure
+house operation during periods of interim.
+===
+Fall/Winter essential officers will be appointed as winter interim managers, and Winter/Fall essential
+officers will be appointed as summer interim managers. These officers will be notified of their appointments
+to interim manager by the president prior to the deadline outlined in @5.8.3.
+If these appointments are declined, elections will be held to fill the positions of all essential officers
+who declined.
+]
+=== <5.8.3>
 Interim Managers and Turnover Officers shall be elected in a timely manner specified by the ICC Standing Rules or five weeks prior to the  end of the contract period, whichever comes first.
 ===
 If there is no trained President, the Interim Manager shall facilitate  the first House Meeting of the contract period to elect a new President.
@@ -885,7 +901,7 @@ The reason for the fine must be given in the House Council Report.
 ===
 House Council may be dissolved in periods of low occupancy.
 ===
-The House Council may propose the removal of any House Officer. (@5.5)
+The House Council may propose the removal of any House Officer. (@5.4)
 ===
 The House Council may designate a new chair by simple majority vote  at a meeting facilitated by the Education Chair.
 = Suite Organization
