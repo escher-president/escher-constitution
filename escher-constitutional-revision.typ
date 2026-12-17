@@ -27,8 +27,8 @@
 )
 
 // Define custom revision functions
-#let del(body) = text(fill: red, strike(body))
-#let add(body) = text(fill: blue, strong(body))
+#let del(body) = { set text(fill: red); show text: strike; body }
+#let add(body) = { set text(fill: blue); show text: strong; body }
 #let active-heading = state("active-heading", none)
 #let in-par-rule = state("in-par-rule", false)
 #let heading-printed = state("heading-printed", false)
@@ -481,7 +481,7 @@ Members have a right to reasonable accommodation in the house and  in their labo
 = House Officers
 == Officer and Co-Officer Limits <5.1>
 // Remove empty section
-All officers shall begin their terms on the first day of the contract period  for which they were elected. Co-officerships shall be limited according to the following table:
+All officers shall begin their terms on the first day of the contract period for which they were elected. Co-officerships shall be limited according to the following #del[table]#add[schedule]:
 #del[
 #table(columns: 3, 
   table.header([*Position*], [*Normal Occupancy*], [*Low Occupancy*]),
@@ -501,21 +501,57 @@ All officers shall begin their terms on the first day of the contract period  fo
 )
 ]
 #add[
-#table(columns: 4, 
-  table.header([*Position*], [*Fall/Winter*], [*Winter/Fall*], [*Summer/Low Occupancy*]),
-  [House President], [1], [1], [1],
-  [Vice Presidents], [2], [0], [1],
-  [Treasurer], [1], [1], [1],
-  [Board Representatives], [5], [0], [3],
-  [Secretary], [1], [0], [1],
-  [Work Manager], [1], [1], [1],
-  [Kitchen Manager], [1], [1], [2],
-  [Maintenance Manager], [1], [1], [1],
-  [Sustainability Steward], [1], [0], [0],
-  [Social Chair], [1], [0], [0],
-  [Education Chair], [1], [1], [1],
-  [Technology Advisor], [1], [0], [0],
-  [Cooperative Health Coordinator], [1], [0], [0]
+  Beginning their term at the start of a Fall contract period, and serving through the end of the 
+  subsequent Winter contract period:
+  - 1 House President
+  - 2 Vice Presidents
+  - 1 Treasurer
+  - 5 Board Representatives
+  - 1 Secretary
+  - 1 Work Manager
+  - 1 Kitchen Manager
+  - 1 Maintenance Manager
+  - 1 Sustainability Steward
+  - 1 Social Chair
+  - 1 Education Chair
+  - 1 Technology Advisor
+  - 1 Cooperative Health Coordinator
+  Beginning their term at the start of a Winter contract period, serving to the end of that Winter contract period, then serving for the entire 
+  subsequent Fall contract period:
+  - 1 House President
+  - 1 Treasurer
+  - 1 Work Manager
+  - 1 Kitchen Manager
+  - 1 Maintenance Manager
+  - 1 Education Chair
+  Beginning their term at the start of a Summer contract period, and serving for the entirety of that contract period:
+  - 1 House President
+  - 1 Vice President
+  - 1 Treasurer
+  - 3 Board Representatives
+  - 1 Secretary
+  - 1 Work Manager
+  - 2 Kitchen Managers
+  - 1 Maintenance Manager
+  - 1 Education Chair
+  
+At all times, the house will maintain a number of officers as specified in the table below. If special elections occur,
+the term for the elected officer(s) will be determined on a case-by-case basis to restore a regular election cadence.
+#table(columns: 3, 
+  table.header([*Position*], [*Normal Occupancy*], [*Low Occupancy*]),
+  [House President], [2], [1],
+  [Vice Presidents], [2], [1],
+  [Treasurer], [2], [1],
+  [Board Representatives], [5], [3],
+  [Secretary], [1], [1],
+  [Work Manager], [2], [1],
+  [Kitchen Manager], [2], [2],
+  [Maintenance Manager], [2], [1],
+  [Sustainability Steward], [1], [0],
+  [Social Chair], [1], [0],
+  [Education Chair], [1], [0],
+  [Technology Advisor], [1], [0],
+  [Cooperative Health Coordinator], [1], [0]
 )
 ]
 ===
@@ -525,8 +561,10 @@ Co-Officers will divide the labor required for a role as necessary. For  example
 Standing Rules may establish minimums for certain assistant roles  dependent on occupancy. If such a standing rule does not exist,  except for situations of low occupancy, the following shall apply: 
 ===
 There shall be at least 1 Assistant to the President
+#del[
 ===
-There shall be at least 1 Assistant to the Work Manager
+There shall be at least 1 Assistant to the Work Manager.
+]
 ===
 There shall be at least #del[4]#add[1] Assistant Kitchen Manager#del[s].
 ===
@@ -796,13 +834,17 @@ An officer shall be automatically removed from office if they are  expelled from
 Any officer may be removed by passed proposal at a house meeting. A minimum of 15 members or 1/4 of current House membership, whichever is higher, must participate in a vote to remove a house officer.
 == Assistants
 === Assistant to the Kitchen Manager
+#del[
 ====
-A maximum of 5 Assistants to the Kitchen Manager may be chosen  at any time. 
+A maximum of 5 Assistants to the Kitchen Manager may be chosen  at any time.
+]
 ====
 Operate under the supervision of the Kitchen Manager.
-=== Assistant to the Work Manager 
+=== Assistant to the Work Manager
+#del[
 ====
 A maximum of one Assistant to the Work Manager may be chosen at any time.
+]
 ====
 Operate under the supervision of the Work Manager.
 ===
