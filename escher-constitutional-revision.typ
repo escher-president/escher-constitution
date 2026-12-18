@@ -923,7 +923,7 @@ The House may establish in standing rules a system by which suite members are fi
 = Finances
 #add[The house's policy with regards to finance adheres more strictly to the ICC standing rules than other aspects of house policy,
 due to the centralized nature of payment and funds disbursement. If not addressed in Escher's constitution or house policy,
-we defer to the ICC standing rules for policy.
+we defer to the ICC standing rules (#link("https://policy.icc.coop/index.php/Standing_Rules")) for policy.
 ]
 == The General Fund
 ===
