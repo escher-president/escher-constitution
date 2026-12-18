@@ -917,10 +917,14 @@ Kitchen Usage Expectations
 ===
 No suite may deny access or use of its facilities to any House member,  but all House members are expected to conform to the posted Suite Rules.
 ===
-It is the responsibility of each suite member to ensure that their suite  is a clean, well-organized, and cooperative environment.
+It is the responsibility of each suite member to ensure that their suite is a clean, well-organized, and cooperative environment.
 ===
 The House may establish in standing rules a system by which suite members are fined for failing to uphold their responsibility to their suites.
 = Finances
+#add[The house's policy with regards to finance adheres more strictly to the ICC standing rules than other aspects of house policy,
+due to the centralized nature of payment and funds disbursement. If not addressed in Escher's constitution or house policy,
+we defer to the ICC standing rules for policy.
+]
 == The General Fund
 ===
 All House money that is not placed into the Amenities Fund (@8.2) shall be placed in the General Fund in accordance with current ICC accounting procedures.
@@ -956,7 +960,9 @@ When the proposed Standing Rule would take effect. (If  unspecified, the rule wo
 ===
 The Standing Rule will be voted on in accordance with the general House voting process, as defined in @3.3.
 ===
-Standing Rules must be in written form and should be included with  House policy alongside this Constitution.
+Standing Rules must be in written form and #add[accessible digitally and in print upon request, including dated meeting minutes
+with a voting record showing that it passed. Any asserted standing rule that cannot be traced back to a voting record is invalid. ]#del[should be included with House policy alongside this Constitution.]
+
 ===
 A Standing Rule may be overturned by proposal at any regular House meeting.
 == Defined Standing Rules
